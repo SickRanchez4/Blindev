@@ -42,6 +42,7 @@ $(function () {
         let dragStartX = 0;
         let dragDistance = 0;
         let dragged = false;
+        let activePointerId = null;
         let $lastProject = null;
 
         const visibleProjects = () => $allProjects.filter(function () {
@@ -100,18 +101,19 @@ $(function () {
             renderCarousel();
         });
 
-        $('.portfolioContainer').on('mousedown', (event) => {
-            if (event.button !== 0) return;
+        $('.portfolioContainer').on('pointerdown', (event) => {
+            if (event.button !== 0 || activePointerId !== null) return;
             dragging = true;
             dragged = false;
+            activePointerId = event.pointerId;
             dragStartX = event.pageX;
             dragDistance = 0;
             $track.addClass('is-dragging');
-            event.preventDefault();
+            if (event.pointerType === 'mouse') event.preventDefault();
         });
 
-        $(document).on('mousemove.portfolioCarousel', (event) => {
-            if (!dragging) return;
+        $(document).on('pointermove.portfolioCarousel', (event) => {
+            if (!dragging || event.pointerId !== activePointerId) return;
             dragDistance = event.pageX - dragStartX;
             if (Math.abs(dragDistance) > 5) dragged = true;
 
@@ -122,9 +124,10 @@ $(function () {
             $track.css('transform', `translate3d(${(-carouselIndex * cardWidth()) + adjustedDistance}px, 0, 0)`);
         });
 
-        $(document).on('mouseup.portfolioCarousel', () => {
-            if (!dragging) return;
+        $(document).on('pointerup.portfolioCarousel pointercancel.portfolioCarousel', (event) => {
+            if (!dragging || event.pointerId !== activePointerId) return;
             dragging = false;
+            activePointerId = null;
             $track.removeClass('is-dragging');
 
             const threshold = Math.min(90, cardWidth() * .18);
