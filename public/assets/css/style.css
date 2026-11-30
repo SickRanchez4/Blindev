@@ -331,8 +331,9 @@ p {
 
 .portfolio-carousel {
   position: relative;
-  width: calc(100% - 120px);
+  width: min(100%, 1200px);
   max-width: 1200px;
+  padding: 0 58px;
   margin: 0 auto;
 }
 
@@ -418,45 +419,64 @@ p {
 
 .portfolio-carousel-control {
   position: absolute;
-  z-index: 2;
-  top: 92px;
-  width: 44px;
-  height: 44px;
+  z-index: 50 !important;
+  top: 105px;
+  display: grid !important;
+  width: 40px;
+  height: 40px;
   padding: 0;
-  border: 1px solid #a9d6aa;
-  border-radius: 50%;
-  color: #32743d;
-  background: #dff5df;
-  box-shadow: 0 8px 24px rgb(25 54 22 / 14%);
+  place-items: center;
+  border: 0;
+  border-radius: 0;
+  color: #7cc576;
+  background: transparent !important;
+  box-shadow: none;
   cursor: pointer;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1;
   transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.portfolio-carousel-control svg {
+  width: 30px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  pointer-events: none;
 }
 
 .portfolio-carousel-control:hover,
 .portfolio-carousel-control:focus {
-  border-color: var(--color-primary);
-  color: var(--color-white);
-  background: var(--color-primary);
+  border-color: transparent;
+  color: #4f9f57;
+  background: transparent;
   outline: none;
 }
 
 .portfolio-carousel-control:disabled {
-  opacity: .62;
+  opacity: 1 !important;
   cursor: default;
 }
 
 .portfolio-carousel-control:disabled:hover {
-  border-color: #a9d6aa;
-  color: #32743d;
-  background: #dff5df;
+  border-color: transparent;
+  color: #7cc576;
+  background: transparent;
 }
 
 .portfolio-carousel-prev {
-  left: -54px;
+  left: 0;
 }
 
 .portfolio-carousel-next {
-  right: -54px;
+  right: 0;
 }
 
 .portfolio-carousel-status {
