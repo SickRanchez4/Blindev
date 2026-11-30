@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Electrical Analysis</title>
+  <desc id="desc">Rayo sobre una gráfica de consumo eléctrico.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#172b54"/>
+      <stop offset="1" stop-color="#0d6e79"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="28" fill="url(#bg)"/>
+  <path d="M95 365h610M95 105v260" stroke="#91d9dc" stroke-width="7" opacity=".55"/>
+  <path d="M125 320l105-78 95 36 110-128 93 55 130-108" fill="none" stroke="#68edc6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415 67L285 253h105l-36 145 163-204H407z" fill="#ffd75a" stroke="#fff0a8" stroke-width="8" stroke-linejoin="round"/>
+  <text x="400" y="440" fill="#fff" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle">ELECTRICAL ANALYSIS</text>
+</svg>

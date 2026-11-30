@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Currículum Digital</title>
+  <desc id="desc">Documento profesional con avatar y código web.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#333d62"/>
+      <stop offset="1" stop-color="#1c2341"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="28" fill="url(#bg)"/>
+  <rect x="220" y="50" width="360" height="340" rx="18" fill="#f9fbff"/>
+  <circle cx="330" cy="143" r="50" fill="#7cc576"/>
+  <circle cx="330" cy="128" r="18" fill="#fff"/>
+  <path d="M290 176c9-29 71-29 80 0" fill="#fff"/>
+  <path d="M420 115h105M420 143h82M420 171h96M270 235h255M270 270h220M270 305h245" stroke="#b2bcd3" stroke-width="14" stroke-linecap="round"/>
+  <path d="M125 290l-55-50 55-50M675 290l55-50-55-50M365 435h70" fill="none" stroke="#7cc576" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="460" fill="#fff" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">CURRÍCULUM DIGITAL</text>
+</svg>

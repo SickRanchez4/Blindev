@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Artificial Vision Security</title>
+  <desc id="desc">Ojo de visión artificial sobre una retícula de seguridad.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071e2b"/>
+      <stop offset="1" stop-color="#102f3b"/>
+    </linearGradient>
+    <radialGradient id="iris">
+      <stop stop-color="#b8f1ff"/>
+      <stop offset=".45" stop-color="#39d5b4"/>
+      <stop offset="1" stop-color="#07838b"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" rx="28" fill="url(#bg)"/>
+  <g opacity=".2" stroke="#79e4c5" stroke-width="2">
+    <path d="M0 80h800M0 160h800M0 240h800M0 320h800M0 400h800M100 0v480M200 0v480M300 0v480M400 0v480M500 0v480M600 0v480M700 0v480"/>
+  </g>
+  <path d="M135 225c65-91 142-136 265-136s200 45 265 136c-65 91-142 136-265 136S200 316 135 225z" fill="#08161e" stroke="#68d8bd" stroke-width="14"/>
+  <circle cx="400" cy="225" r="103" fill="url(#iris)" stroke="#dbfff7" stroke-width="8"/>
+  <circle cx="400" cy="225" r="48" fill="#082029"/>
+  <circle cx="420" cy="202" r="16" fill="#fff"/>
+  <g fill="none" stroke="#68d8bd" stroke-width="12" stroke-linecap="round">
+    <path d="M85 140V88h52M715 140V88h-52M85 310v52h52M715 310v52h-52"/>
+  </g>
+  <text x="400" y="425" fill="#e6fffa" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">ARTIFICIAL VISION SECURITY</text>
+</svg>

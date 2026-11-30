@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">N8N Workflows</title>
+  <desc id="desc">Flujo de automatización conectado por nodos.</desc>
+  <rect width="800" height="480" rx="28" fill="#fff4ef"/>
+  <g fill="none" stroke="#eb5e55" stroke-width="14" stroke-linecap="round">
+    <path d="M180 245h145"/>
+    <path d="M475 245h145"/>
+    <path d="M325 245c50 0 50-110 100-110"/>
+    <path d="M325 245c50 0 50 110 100 110"/>
+    <path d="M475 245c0 0 28 0 44-30"/>
+  </g>
+  <g fill="#fff" stroke="#d93f45" stroke-width="10">
+    <rect x="95" y="190" width="115" height="110" rx="24"/>
+    <rect x="440" y="80" width="115" height="110" rx="24"/>
+    <rect x="440" y="300" width="115" height="110" rx="24"/>
+    <rect x="590" y="190" width="115" height="110" rx="24"/>
+  </g>
+  <g fill="#eb5e55">
+    <circle cx="152" cy="245" r="20"/>
+    <circle cx="497" cy="135" r="20"/>
+    <circle cx="497" cy="355" r="20"/>
+    <circle cx="647" cy="245" r="20"/>
+  </g>
+  <text x="400" y="455" fill="#9f2834" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle">N8N WORKFLOWS</text>
+</svg>

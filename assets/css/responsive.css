@@ -82,6 +82,31 @@
 	.main-section.contact{ background-size:contain;}
 	.Portfolio-nav li a{ padding:5px 16px;}
 	.Portfolio-nav li{ display:block;}
+	.portfolio-modal{
+		padding:14px;
+	}
+	.portfolio-modal-content{
+		padding:42px 26px 30px;
+	}
+	.portfolio-modal-summary{
+		font-size:16px;
+	}
+	.portfolio-carousel{
+		width:100%;
+		padding:0 18px;
+	}
+	.portfolio-carousel-control{
+		top:88px;
+		width:38px;
+		height:38px;
+		line-height:38px;
+	}
+	.portfolio-carousel-prev{
+		left:2px;
+	}
+	.portfolio-carousel-next{
+		right:2px;
+	}
 	/*.isotope-item img{ width:300px; left:50%; margin-left:-100px;}
 	.isotope-item{ width:300px; margin:0px auto;}
 	.isotope{ width:400px; margin:0px auto;}
@@ -98,8 +123,15 @@
 	.social-link{ margin-left:0px;}
 	.form{ margin:0}
 	.c-logo-part ul li{ display:block;}
-	.Portfolio-box{  max-width:300px !important; width:96.4% !important; margin:0 !important}
 	.Portfolio-box img { max-width:100%;}
-	.portfolioContainer{ width:280px !important; margin:0 auto !important } 
+	.Portfolio-box{
+		height:365px;
+		margin-bottom:20px;
+		padding:0 38px;
+	}
+	.portfolio-modal-actions a{
+		justify-content:center;
+		width:100%;
+	}
 	
 }
